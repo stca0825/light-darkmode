@@ -1,0 +1,21 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.app--light {
+  --app-bg: #f5f5f5;
+  --app-text: #222222;
+  background-color: var(--app-bg);
+  color: var(--app-text);
+}
+.app--dark {
+  --app-bg: #1a1a1a;
+  --app-text: #f5f5f5;
+  background-color: var(--app-bg);
+  color: var(--app-text);
+}
